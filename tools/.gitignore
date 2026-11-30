@@ -1,0 +1,4 @@
+snaps/
+*.log
+*.log.err
+__pycache__/
